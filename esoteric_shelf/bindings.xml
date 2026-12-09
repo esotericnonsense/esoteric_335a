@@ -1,0 +1,6 @@
+<Bindings>
+    <Binding name="CLICK esoteric_shelfOpenBagBind:LeftButton"   header="ESOTERICSHELF" default="ALT-B"/>
+    <Binding name="CLICK esoteric_shelfCloseBagBind:LeftButton"  header="ESOTERICSHELF" default="ALT-SHIFT-B"/>
+    <Binding name="CLICK esoteric_shelfOpenCharBind:LeftButton"  header="ESOTERICSHELF" default="ALT-C"/>
+    <Binding name="CLICK esoteric_shelfCloseCharBind:LeftButton" header="ESOTERICSHELF" default="ALT-SHIFT-C"/>
+</Bindings>

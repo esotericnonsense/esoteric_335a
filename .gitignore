@@ -1,0 +1,75 @@
+# Ignore config.lua to allow the user / developer to specify their own
+
+config.lua
+
+# Ignore *.custom.sh to allow overriding the link_addons.sh script with
+# custom environment variables
+
+*.custom.sh
+
+# --- below is the generic ignore file ---
+
+# ---------- vim ----------
+# swap files (.swp, .swo, .swn, .sw?)
+[._]*.sw[a-p]
+[._]*.s[a-v][a-z]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+# persistent undo (undofile) and backup/backupdir files
+*.un~
+.*.un~
+*~
+.*~
+# session / netrw / tag files
+Session.vim
+.viminfo
+.netrwhist
+tags
+TAGS
+.ctags
+
+# ---------- other editors / OS (in case a co-author isn't on vim) ----------
+*#
+*.kate-swp
+*.sublime-*
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+__MACOSX/
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.lnk
+.idea/
+.vscode/
+
+# ---------- lua tooling ----------
+*.luac
+luac.out
+.luacheckcache
+.luacov
+luacov.stats.out
+luacov.report.out
+*.luacov
+
+# ---------- packager / release output ----------
+# .pkgmeta stays tracked; only the built artifacts are ignored
+.release/
+.release-*/
+dist/
+build/
+*.zip
+*.tar.gz
+
+# ---------- misc junk ----------
+*.bak
+*.tmp
+*.log
+*.orig
+*.rej
+*.diff
+*.patch~
+
+# ---------- optional: only if libs are git submodules ----------
+# Libs/

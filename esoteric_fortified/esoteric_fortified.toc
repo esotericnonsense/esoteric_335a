@@ -1,0 +1,11 @@
+# esoteric_fortified
+# Copyright (c) 2026 Daniel Edgecumbe <d@esotericnonsense.com>
+# SPDX-License-Identifier: MIT
+
+## Interface: 30300
+## Title: esoteric_fortified
+## Author: Daniel Edgecumbe <d@esotericnonsense.com>
+
+config.default.lua
+config.lua
+esoteric_fortified.lua

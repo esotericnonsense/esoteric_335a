@@ -1,0 +1,12 @@
+# esoteric_shelf
+# Copyright (c) 2026 Daniel Edgecumbe <d@esotericnonsense.com>
+# SPDX-License-Identifier: MIT
+
+## Interface: 30300
+## Title: esoteric_shelf
+## Author: Daniel Edgecumbe <d@esotericnonsense.com>
+
+config.default.lua
+config.lua
+esoteric_shelf.lua
+bindings.xml
